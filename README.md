@@ -1,63 +1,259 @@
 # THE MASALA ATLAS
 
-**Discover India, One Spice at a Time.**
+### Discover India, One Spice at a Time.
 
-A modern, frontend-only React + TypeScript + Vite e-commerce showcase celebrating India's regional spice blends with photorealistic matte resealable pouch photography, a Flipkart-style promotional hero carousel, interactive animated ingredient exploration, and LocalStorage shopping bag & wishlist persistence.
-
----
-
-## Features
-
-- **Brand Identity & Colour System**: Deep Forest Green (`#193B2B`), Warm Gold (`#C49A45`), Cream (`#F7F1E5`), Spice Red (`#9D352A`), and Dark Charcoal (`#25251F`), paired with Playfair Display headings and DM Sans body typography.
-- **Flipkart-Style Animated Hero Carousel**: Five auto-advancing horizontal-slide promotional banners with hover/focus pause, previous/next controls, pagination dots, and featured pouch spotlights.
-- **Eight Core Photorealistic Masala Pouches** (`100g` & `200g` pack sizes):
-  1. Chicken Biryani Masala
-  2. Mutton Biryani Masala
-  3. Donne Biryani Masala
-  4. Naati Style Biryani Masala
-  5. Fish Masala
-  6. Chicken Masala
-  7. Mutton Masala
-  8. Andhra Style Masala
-- **Animated Spice Ingredient Exploration**: Click any product image or **Explore Ingredients** button to animate illustrative whole spices (cardamom, cinnamon, star anise, cloves, bay leaf, coriander, black pepper, red chillies, turmeric, cumin, fenugreek, curry leaves) floating and rotating around the pouch with culinary role descriptions.
-- **Interactive Shop, Search, Wishlist & Cart**: Instant live search dropdown, dedicated `/shop` storefront with category filtering, price sorting, 3D tilt hover cards, LocalStorage-persisted wishlist (`masala_atlas_wishlist_v1`) and shopping bag (`masala_atlas_cart_v1`), zoomable Product Details gallery, Explore India regional guide, and connected Recipes journal.
+A modern, responsive Indian spice e-commerce showcase built using React, TypeScript, and Vite. The Masala Atlas celebrates India's regional spice blends through premium product photography, interactive ingredient exploration, animated promotional banners, and a smooth shopping experience.
 
 ---
 
-## Getting Started in VS Code
+## 1. Project Overview
+
+The Masala Atlas is a frontend-only e-commerce website prototype designed for a premium Indian masala brand.
+
+The platform focuses on:
+- Authentic Indian regional masala products.
+- Premium product presentation.
+- Interactive shopping experience.
+- Animated ingredient exploration.
+- Responsive user interface.
+- Modern brand identity and visual storytelling.
+
+## 2. Key Features
+
+### Homepage
+- Premium brand identity and navigation.
+- Flipkart-style animated promotional hero carousel.
+- Featured masala product collections.
+- Regional spice highlights.
+- Recipe recommendations.
+
+### Product Catalogue
+- Eight regional masala products.
+- Product search functionality.
+- Category filtering.
+- Price sorting.
+- Product details navigation.
+- 100g and 200g demonstration pack sizes.
+
+### Interactive Ingredient Exploration
+- Explore ingredients through product images.
+- Animated floating and rotating spice illustrations.
+- Ingredient descriptions and culinary roles.
+- Interactive spice exploration experience.
+
+### Shopping Cart & Wishlist
+- Add and remove products.
+- Update product quantities.
+- Automatic subtotal calculation.
+- LocalStorage persistence for cart and wishlist.
+
+### Additional Pages
+- Explore India.
+- Product Details.
+- Recipes.
+- About Us.
+- Contact Us.
+- Shopping Cart.
+
+## 3. Product Catalogue
+
+The website features eight demonstration masala products:
+
+1. Chicken Biryani Masala
+2. Mutton Biryani Masala
+3. Donne Biryani Masala
+4. Naati Style Biryani Masala
+5. Fish Masala
+6. Chicken Masala
+7. Mutton Masala
+8. Andhra Style Masala
+
+## 4. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript / TypeScript | Application logic |
+| React.js | Frontend development |
+| Vite | Development and build tool |
+| React Router | Page navigation |
+| Tailwind CSS | UI styling, if installed |
+| Framer Motion | Animations, if installed |
+| Lucide React | Icons, if installed |
+| LocalStorage | Cart and wishlist persistence |
+| Git & GitHub | Version control |
+
+*Retain only the libraries actually installed and used in the project.*
+
+## 5. Brand Identity
+
+The Masala Atlas uses a premium Indian spice-inspired visual identity.
+
+| Colour | Hex Code |
+|---|---|
+| Deep Forest Green | #193B2B |
+| Warm Gold | #C49A45 |
+| Cream | #F7F1E5 |
+| Spice Red | #9D352A |
+| Dark Charcoal | #25251F |
+
+Typography:
+- Playfair Display – Headings.
+- DM Sans – Body text.
+
+## 6. Installation & Setup
 
 ### Prerequisites
-- **Node.js** 18+ and **npm** 9+
+- Node.js 18+
+- npm
+- Visual Studio Code
 
-### Installation & Local Development
+### Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### Navigate to Project Folder
+
+```bash
+cd the-masala-atlas
+```
+
+### Install Dependencies
 
 ```bash
 npm install
+```
+
+### Start Development Server
+
+```bash
 npm run dev
 ```
 
-The development server runs locally (configured on port `3000`).
+Open the local URL displayed in your terminal to access the website.
 
-### Production Build & Type Check
+### Production Build
 
 ```bash
-npm run lint
 npm run build
 ```
 
----
+The production-ready files will be generated inside the `dist` folder.
 
-## Project Structure
+## 7. Project Structure
 
 ```text
-src/
-├── assets/images/        # Photorealistic pouch and culinary photography
-├── components/           # Navbar, HeroCarousel, ProductCard, IngredientExplorer, BrandMark, Footer
-├── context/              # CartContext (cart + wishlist LocalStorage state)
-├── data/                 # 8 products, regional profiles, and 6 connected recipes
-├── hooks/                # Motion & reduced-motion preference helpers
-├── pages/                # Home, Shop, ProductDetails, ExploreIndia, Recipes, About, Contact, Cart
-└── utils/                # Multi-token case-insensitive product search
+the-masala-atlas/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   │   └── images/
+│   │
+│   ├── components/
+│   │   ├── Navbar
+│   │   ├── HeroCarousel
+│   │   ├── ProductCard
+│   │   ├── IngredientExplorer
+│   │   ├── BrandMark
+│   │   └── Footer
+│   │
+│   ├── context/
+│   │   └── CartContext
+│   │
+│   ├── data/
+│   ├── hooks/
+│   ├── pages/
+│   │   ├── Home
+│   │   ├── Shop
+│   │   ├── ProductDetails
+│   │   ├── ExploreIndia
+│   │   ├── Recipes
+│   │   ├── About
+│   │   ├── Contact
+│   │   └── Cart
+│   │
+│   └── utils/
+│
+├── package.json
+├── package-lock.json
+├── index.html
+└── README.md
 ```
 
-> **Demonstration Notice**: All prices, pack sizes, ingredients, and checkout summaries are frontend demonstration sample data. No real payments or personal data are processed or transmitted.
+*Refer to the actual repository for the complete file structure.*
+
+## 8. Screenshots
+
+Add screenshots of the completed website to showcase its design and functionality.
+
+Recommended screenshots:
+
+- Homepage
+- Product Catalogue
+- Product Details
+- Ingredient Exploration
+- Explore India
+- Recipes
+- About Us
+- Contact Us
+- Shopping Cart
+
+Suggested folder:
+
+```text
+screenshots/
+├── homepage.png
+├── shop.png
+├── product-details.png
+├── ingredient-explorer.png
+├── explore-india.png
+├── recipes.png
+├── about.png
+├── contact.png
+└── cart.png
+```
+
+## 9. Deployment
+
+The application can be deployed using Vercel.
+
+Deployment configuration:
+
+- Framework Preset: Vite
+- Build Command: `npm run build`
+- Output Directory: `dist`
+
+After successful deployment, add your live website URL below.
+
+**Live Website:** Add your Vercel URL here.
+
+**GitHub Repository:** Add your GitHub repository URL here.
+
+## 10. Demonstration Notice
+
+This project is a frontend-only e-commerce demonstration.
+
+All product prices, pack sizes, ingredient descriptions, and shopping information are sample demonstration data.
+
+No real payment gateway, production order processing, or actual customer information collection is implemented.
+
+## 11. Developer
+
+**Project Name:** The Masala Atlas
+
+**Project Type:** E-Commerce Website Development
+
+**Development:** Individual Frontend Project
+
+**Technologies:** React, TypeScript, Vite, HTML5 and CSS3
+
+---
+
+### The Masala Atlas
+
+*Discover India, One Spice at a Time.*
